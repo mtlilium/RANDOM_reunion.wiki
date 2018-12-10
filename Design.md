@@ -1,5 +1,10 @@
 # デザイン
 
+### レポジトリ
+
+[Design Project](https://github.com/sugichan0116/ProjectDesign)
+- もしかするとこちらで開発するかも？
+
 ### 仕様書
 
 [仕様書（仮）](https://docs.google.com/presentation/d/1jzkyNweCRoYq0J8qg3B1Yzbq1pKrDhAhq0kowE5kvvU/edit?usp=sharing)
