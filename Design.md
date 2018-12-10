@@ -1,21 +1,15 @@
 # デザイン
 デザインチームに関する総合情報ページ
 
-### レポジトリ
+### タスク
 
-[Design Project](https://github.com/sugichan0116/ProjectDesign)
-- もしかするとこちらで開発するかも？
-- 現在チーフが制作したドット絵はすべてこちらに公開中
+このチームに振られたタスクです。
+https://github.com/mtlilium/RANDOM_reunion/projects/1
 
 ### 仕様書
 
 [仕様書（仮）](https://docs.google.com/presentation/d/1jzkyNweCRoYq0J8qg3B1Yzbq1pKrDhAhq0kowE5kvvU/edit?usp=sharing)
 - プロジェクト向けにドット絵を書く場合はこの仕様書を参考にしてくださると助かります。
-
-### タスク
-
-このチームに振られたタスクです。
-https://github.com/mtlilium/RANDOM_reunion/projects/1
 
 ******
 
@@ -25,3 +19,11 @@ https://github.com/mtlilium/RANDOM_reunion/projects/1
 
 - [第一回　ドット絵の基本](https://docs.google.com/presentation/d/1JyzkisKG4NOKT8HSIf0-ahAsJpimoRcp4nyNUe636BE/edit?usp=sharing)
 - [第二回　岩を描いてみる](https://docs.google.com/presentation/d/1SkymCqIj5piIkDIav7xtPTEUCMILmndg7jnUJyKzjJY/edit?usp=sharing)
+
+******
+
+### レポジトリ
+
+[Design Project](https://github.com/sugichan0116/ProjectDesign)
+- もしかするとこちらで開発するかも？
+- 現在チーフが制作したドット絵はすべてこちらに公開中
