@@ -12,6 +12,11 @@
 [仕様書（仮）](https://docs.google.com/presentation/d/1jzkyNweCRoYq0J8qg3B1Yzbq1pKrDhAhq0kowE5kvvU/edit?usp=sharing)
 - プロジェクト向けにドット絵を書く場合はこの仕様書を参考にしてくださると助かります。
 
+### タスク
+
+このチームに振られたタスクです。
+https://github.com/mtlilium/RANDOM_reunion/projects/1
+
 ******
 
 ### ドット絵講習 Get Started!
