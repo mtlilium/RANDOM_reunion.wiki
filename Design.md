@@ -15,9 +15,10 @@ https://github.com/mtlilium/RANDOM_reunion/projects/1
 
 ******
 ## 勉強会
-### ドット絵講習 Get Started!
+### ドット絵講習
+![](https://raw.githubusercontent.com/sugichan0116/ProjectDesign/master/dot/presen/logo.png)
 
-ドット絵を描いてみたい。でも描いたことがない、という人向けのドット絵マニュアル。随時製作中。
+ドット絵を描いてみたい。でも描いたことがない、という人向けのドット絵マニュアル。随時製作中。 Get Started!
 
 - [第一回　ドット絵の基本](https://docs.google.com/presentation/d/1JyzkisKG4NOKT8HSIf0-ahAsJpimoRcp4nyNUe636BE/edit?usp=sharing)
 - [第二回　岩を描いてみる](https://docs.google.com/presentation/d/1SkymCqIj5piIkDIav7xtPTEUCMILmndg7jnUJyKzjJY/edit?usp=sharing)
