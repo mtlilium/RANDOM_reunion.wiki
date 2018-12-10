@@ -1,17 +1,22 @@
 # デザイン
+デザインチームに関する総合情報ページ
 
 ### レポジトリ
 
 [Design Project](https://github.com/sugichan0116/ProjectDesign)
 - もしかするとこちらで開発するかも？
+- 現在チーフが制作したドット絵はすべてこちらに公開中
 
 ### 仕様書
 
 [仕様書（仮）](https://docs.google.com/presentation/d/1jzkyNweCRoYq0J8qg3B1Yzbq1pKrDhAhq0kowE5kvvU/edit?usp=sharing)
+- プロジェクト向けにドット絵を書く場合はこの仕様書を参考にしてくださると助かります。
 
 ******
 
-### ドット絵講習
+### ドット絵講習 Get Started!
+
+ドット絵を描いてみたい。でも描いたことがない、という人向けのドット絵マニュアル。随時製作中。
 
 - [第一回　ドット絵の基本](https://docs.google.com/presentation/d/1JyzkisKG4NOKT8HSIf0-ahAsJpimoRcp4nyNUe636BE/edit?usp=sharing)
 - [第二回　岩を描いてみる](https://docs.google.com/presentation/d/1SkymCqIj5piIkDIav7xtPTEUCMILmndg7jnUJyKzjJY/edit?usp=sharing)
