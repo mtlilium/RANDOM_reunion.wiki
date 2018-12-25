@@ -104,6 +104,11 @@ Default.jsonはその構造(マップの建物やマップ地表)の一番初め
 <details><summary><a id="Interfaces">インターフェース</a></summary><div> 
 
 ```
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
 interface IJsonIO{//.json形式での入出力をサポートするものに付与するインターフェース. 実際にはJsonIO.JsonExport<T>とJsonIO.JsonImport<T>を使う
     bool JsonExport(string path,string name,bool overwrite);//pathディレクトリに[naem].jsonとして保存 成功すればtrue 失敗すればfalse
     bool JsonImport(string path,string name,bool overwrite);//pathディレクトリの[naem].jsonを読み込み,自分自身に適用 成功すればtrue 失敗すればfalse
@@ -129,6 +134,11 @@ interface IVisibleObject{//見えるもの(マップチップなど)に付与す
 <details><summary><a id="SystemScript">SystemScript</a></summary><div> 
 
 ```
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
 public class SystemScript : Monobehaviour //システム系を管理するスクリプトとして,何か(RootのオブジェクトやPlayerなど)に適用する
 {
     public Sprite[] SpriteList;//スプライトのリスト
@@ -146,6 +156,11 @@ public class SystemScript : Monobehaviour //システム系を管理するスク
 <details><summary><a id="SystemVariables">SystemVariables</a></summary><div> 
 
 ```
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
 public static class SystemVariables//システム関係の変数を司る静的クラス.
 {
     public string RootPath{get;private set};//READMEを参照
@@ -159,6 +174,11 @@ public static class SystemVariables//システム関係の変数を司る静的�
 <details><summary><a id="JsonIO">JsonIO</a></summary><div> 
 
 ```
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Runtime.Serialization.Json;
+
 public static class JsonIO
 {
     public bool JsonExport<T>(T obj, string path,string name);//objをpathディレクトリに[naem].jsonとして保存 成功すればtrue 失敗すればfalse
@@ -171,6 +191,7 @@ public static class JsonIO
 <details><summary><a id="Field2D&lt;T&gt;">Field2D&lt;T&gt;</a></summary><div> 
 
 ```
+using System;
 public class Field2D<T>//単純な2次元フィールド
 {
     [DataMember]
@@ -192,6 +213,11 @@ public class Field2D<T>//単純な2次元フィールド
 <details><summary><a id="MapCoordinate">MapCoordinate</a></summary><div> 
 
 ```
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
 [DataContract]
 public class MapCoordinate{
     [DataMember]
@@ -215,6 +241,11 @@ public class MapCoordinate{
 <details><summary><a id="MapControllScript">MapControllScript</a></summary><div> 
 
 ```
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
 [DataContract]  
 public class MapControllScript : IJsonSaveLoadable : IVisibleObject{  
     [DataMember]  
@@ -244,6 +275,11 @@ public class MapControllScript : IJsonSaveLoadable : IVisibleObject{
 <details><summary><a id="MapBuildingScript">MapBuildingScript</a></summary><div> 
 
 ```
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
 [DataContract]
 public class MapBuildingScript : IJsonSaveLoadable : IVisibleObjec : MonoBehaviour{
     [IgnoreDataMember]
@@ -279,6 +315,11 @@ public class MapBuildingScript : IJsonSaveLoadable : IVisibleObjec : MonoBehavio
 <details><summary><a id="MapChipScript">MapChipScript</a></summary><div> 
 
 ```
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
 [DataContract]
 public class MapChipScript : IJsonSaveLoadable : IVisibleObject : MonoBehaviour{
     public static const int CHIP_WIDTH = ;//マップチップの横の大きさ
