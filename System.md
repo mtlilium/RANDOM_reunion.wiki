@@ -131,15 +131,15 @@ interface IVisibleObject{//見えるもの(マップチップなど)に付与す
 ```
 </div></details>
 
-<details><summary><a id="SystemScript">SystemScript</a></summary><div> 
-
+<details><summary><a id="SystemScript">SystemScript</a></summary><div>  
+システム系を管理するスクリプトとして,何か(RootのオブジェクトやPlayerなど)に適用し、Awake時にSystemVariablesに代入する  
 ```
 using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class SystemScript : Monobehaviour //システム系を管理するスクリプトとして,何か(RootのオブジェクトやPlayerなど)に適用する
+public class SystemScript : Monobehaviour
 {
     public Sprite[] SpriteList;//スプライトのリスト
     
@@ -154,7 +154,7 @@ public class SystemScript : Monobehaviour //システム系を管理するスク
 </div></details>
 
 <details><summary><a id="SystemVariables">SystemVariables</a></summary><div> 
-
+システム的な変数を管理する。実際はSystemScriptから代入される。  
 ```
 using System;
 using System.Collections;
@@ -171,7 +171,8 @@ public static class SystemVariables//システム関係の変数を司る静的�
 ```
 </div></details>
 
-<details><summary><a id="JsonIO">JsonIO</a></summary><div> 
+<details><summary><a id="JsonIO">JsonIO</a></summary><div>  
+.json形式での入出力を司る。  
 
 ```
 using System;
@@ -188,7 +189,8 @@ public static class JsonIO
 </div></details>
 
 ### <a id="Classes_Map">マップ関係</a>
-<details><summary><a id="Field2D&lt;T&gt;">Field2D&lt;T&gt;</a></summary><div> 
+<details><summary><a id="Field2D&lt;T&gt;">Field2D&lt;T&gt;</a></summary><div>  
+単純な2次元フィールド。  
 
 ```
 using System;
@@ -210,8 +212,8 @@ public class Field2D<T>//単純な2次元フィールド
 ```
 </div></details>
 
-<details><summary><a id="MapCoordinate">MapCoordinate</a></summary><div> 
-
+<details><summary><a id="MapCoordinate">MapCoordinate</a></summary><div>  
+マップ上での座標と実際のUnity上での座標を返還する。  
 ```
 using System;
 using System.Collections;
@@ -238,8 +240,8 @@ public class MapCoordinate{
 ```
 </div></details>
 
-<details><summary><a id="MapControllScript">MapControllScript</a></summary><div> 
-
+<details><summary><a id="MapControllScript">MapControllScript</a></summary><div>  
+マップを包括的に管理するクラス。マップ移動やデータロードに応じてMapBuildingScriptを組み立てる。  
 ```
 using System;
 using System.Collections;
@@ -273,7 +275,7 @@ public class MapControllScript : IJsonSaveLoadable : IVisibleObject{
 </div></details>
 
 <details><summary><a id="MapBuildingScript">MapBuildingScript</a></summary><div> 
-
+MapControllScriptからの要請に応じて、建物単位でのデータ読み込み等の管理をする。  
 ```
 using System;
 using System.Collections;
@@ -317,7 +319,6 @@ public class MapBuildingScript : IJsonSaveLoadable : IVisibleObjec : MonoBehavio
 
 <details><summary><a id="MapChipScript">MapChipScript</a></summary><div> 
 MapBuildingScriptからの要請に応じて、実際にSpriteや当たり判定を司る。  
-
 ```
 using System;
 using System.Collections;
