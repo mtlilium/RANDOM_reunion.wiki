@@ -7,9 +7,17 @@
 * [コード規則](#Codingrule)
 * [ディレクトリ構成](#Dir)
 * [クラスなど](#Classes)
-    * [MapControllScript](#MapControllScript)
-    * [MapBuildingScript](#MapBuildingScript)
-    * [MapChipScript](#MapChipScript)
+    * [システム関係](#Classes_System)
+        * [インターフェース](#Interfaces)
+        * [SystemScript](#SystemScript)
+        * [SystemVariables](#SystemVariables)
+        * [JsonIO](#JsonIO)
+    * [マップ関係](#Classes_Map)
+        * [Field2D&lt;T&gt;](#Field2D&lt;T&gt;)
+        * [MapCoordinate](#MapCoordinate)
+        * [MapControllScript](#MapControllScript)
+        * [MapBuildingScript](#MapBuildingScript)
+        * [MapChipScript](#MapChipScript)
 ***
 <details><summary><a id="Env">開発環境</a></summary><div>  
 
@@ -92,11 +100,11 @@ Default.jsonはその構造(マップの建物やマップ地表)の一番初め
 
 ***
 ## <a id="Classes">クラスなど</a>
-### <a id="Class_System">システム</a>
+### <a id="Classes_System">システム関係</a>
 <details><summary><a id="Interfaces">インターフェース</a></summary><div> 
 
 ```
-interface IJsonIO{//.json形式での入出力をサポートするものに付与するインターフェース. 実際にはUtility.JsonExport<T>とUtility.JsonImport<T>を使う
+interface IJsonIO{//.json形式での入出力をサポートするものに付与するインターフェース. 実際にはJsonIO.JsonExport<T>とJsonIO.JsonImport<T>を使う
     bool JsonExport(string path,string name,bool overwrite);//pathディレクトリに[naem].jsonとして保存 成功すればtrue 失敗すればfalse
     bool JsonImport(string path,string name,bool overwrite);//pathディレクトリの[naem].jsonを読み込み,自分自身に適用 成功すればtrue 失敗すればfalse
 }
@@ -118,7 +126,92 @@ interface IVisibleObject{//見えるもの(マップチップなど)に付与す
 ```
 </div></details>
 
-### <a id="Class_Map">マップ</a>
+<details><summary><a id="SystemScript">SystemScript</a></summary><div> 
+
+```
+public class SystemScript : Monobehaviour //システム系を管理するスクリプトとして,何か(RootのオブジェクトやPlayerなど)に適用する
+{
+    public Sprite[] SpriteList;//スプライトのリスト
+    
+    void Awake();//Awake時にシステム関係(アイテム情報やマップチップ情報など)をロードして,SystemVariable.Initialize(this)で適用する.
+
+    public SaveAs(string savename);//savenameディレクトリに(なければ作成)データを保存する.
+
+    public SaveTemporary(string savename);//Temporaryディレクトリにデータを保存(既に存在する場合上書き)する.
+}
+
+```
+</div></details>
+
+<details><summary><a id="SystemVariables">SystemVariables</a></summary><div> 
+
+```
+public static class SystemVariables//システム関係の変数を司る静的クラス.
+{
+    public string RootPath{get;private set};//READMEを参照
+    Sprite[] SpriteList;//スプライトのリスト
+
+    public void CopiedFrom(SystemScript scr);//scrをコピー
+}
+```
+</div></details>
+
+<details><summary><a id="JsonIO">JsonIO</a></summary><div> 
+
+```
+public static class JsonIO
+{
+    public bool JsonExport<T>(T obj, string path,string name);//objをpathディレクトリに[naem].jsonとして保存 成功すればtrue 失敗すればfalse
+    public T JsonImport<T>(string path,string name);//pathディレクトリの[naem].jsonを読み込む 失敗などで読み込めなければ,LogAssertionで警告を表示しdefault(T)を返す
+}
+```
+</div></details>
+
+### <a id="Classes_Map">マップ関係</a>
+<details><summary><a id="Field2D&lt;T&gt;">Field2D&lt;T&gt;</a></summary><div> 
+
+```
+public class Field2D<T>//単純な2次元フィールド
+{
+    [DataMember]
+    public int X{get;set;}//第1インデクサーのサイズ. set時にはfieldを拡大,縮小(縮小の場合はDebug.Logでの表示)すること.
+
+    [DataMember]
+    public int Y{get;set;}//第2インデクサーのサイズ. set時にはfieldを拡大,縮小(縮小の場合はDebug.Logでの表示)すること.
+
+    [DataMember]
+    public T[][] field;//実際に値が格納されるフィールド.
+    
+    //コンストラクタ. 
+    public Field2D();
+    public Field2D(int x,int y);//X,Y,fieldをサイズを適用し初期化すること.
+}
+```
+</div></details>
+
+<details><summary><a id="MapCoordinate">MapCoordinate</a></summary><div> 
+
+```
+[DataContract]
+public class MapCoordinate{
+    [DataMember]
+    public int X;
+    [DataMember]
+    public int Y;
+
+    public Vector2 ToVector2(){//Vector2に変換
+        return new Vector2(
+            (-x + y)/ 2f / SystemVariable.CHIP_WIDTH,
+            ( x + y)/ 2f / SystemVariable.CHIP_HEIGHT
+        );
+    }
+    public float Depth(){//マップチップの標準的な深さに変換
+        return x + y;
+    }
+}
+```
+</div></details>
+
 <details><summary><a id="MapControllScript">MapControllScript</a></summary><div> 
 
 ```
