@@ -163,7 +163,7 @@ using UnityEngine;
 
 public static class SystemVariables//システム関係の変数を司る静的クラス.
 {
-    public string RootPath{get;private set};//READMEを参照
+    public string RootPath{get;private set};//ディレクトリ構成を参照
     Sprite[] SpriteList;//スプライトのリスト
 
     public void CopiedFrom(SystemScript scr);//scrをコピー
