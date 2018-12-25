@@ -283,6 +283,9 @@ using UnityEngine;
 [DataContract]
 public class MapBuildingScript : IJsonSaveLoadable : IVisibleObjec : MonoBehaviour{
     [IgnoreDataMember]
+    public static GameObject ChipPrefab; //マップチップのプレハブ
+
+    [IgnoreDataMember]
     public MapControllScript Parent{get;set;}//このスクリプトを管理するMapController
 
     [DataMember]
@@ -313,6 +316,7 @@ public class MapBuildingScript : IJsonSaveLoadable : IVisibleObjec : MonoBehavio
 </div></details>
 
 <details><summary><a id="MapChipScript">MapChipScript</a></summary><div> 
+MapBuildingScriptからの要請に応じて、実際にSpriteや当たり判定を司る。  
 
 ```
 using System;
@@ -322,6 +326,7 @@ using UnityEngine;
 
 [DataContract]
 public class MapChipScript : IJsonSaveLoadable : IVisibleObject : MonoBehaviour{
+
     public static const int CHIP_WIDTH = ;//マップチップの横の大きさ
     public static const int CHIP_HEIGHT = ;//マップチップの縦の大きさ
 
