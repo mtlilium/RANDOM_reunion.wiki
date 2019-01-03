@@ -43,7 +43,7 @@ Visual Studio 2017
 上記サイトにない追加の規則は以下の通りとします。
 * データ入出力などでIDisposableインターフェースを持つもの(入出力でSerializerを利用するときなど)はusingスコープを使う  
 * 引数は可能であればpathでディレクトリ、nameで名前を表す。またこのとき、  
-    * pathの最後には\は付けない  
+    * pathの最後には\\は付けない  
     * nameの最後に拡張子は付けない  
 例  
 　C:  
@@ -51,7 +51,7 @@ Visual Studio 2017
 　　└DirB  
 　　　└DirC  
 　カレントディレクトリがC:でDirCにFILE.jsonを保存したいとすると  
-　path = @"DirA/DirB/DirC"  
+　path = "DirA\\DirB\\DirC"  
 　name = FILE  
 * コードに説明をコメントアウトで書く 
 </div></details>
