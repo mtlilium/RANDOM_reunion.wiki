@@ -55,7 +55,7 @@ Visual Studio 2017
 　path = @"DirA/DirB/DirC"  
 　name = FILE  
 * コードに説明をコメントアウトで書く
-* 上記の他クラスの目的などの軽い説明を&lt;summary&gt;タグで囲んで書く(マウスオーバーでタグの内容が見えます)  
+* 上記の他クラスの目的などの軽い説明を&lt;summary&gt;タグで囲んで書く(VisualStudioからだとマウスオーバーでタグの内容が見えます)  
 </div></details>
 
 ***
