@@ -45,7 +45,6 @@ Visual Studio 2017
 * 引数は可能であればpathでディレクトリ、nameで名前を表す。またこのとき、  
     * pathの最後には\は付けない  
     * nameの最後に拡張子は付けない  
-    * @を用いた書き方にする  
 例  
 　C:  
 　└DirA  
@@ -54,8 +53,7 @@ Visual Studio 2017
 　カレントディレクトリがC:でDirCにFILE.jsonを保存したいとすると  
 　path = @"DirA/DirB/DirC"  
 　name = FILE  
-* コードに説明をコメントアウトで書く
-* 上記の他クラスの目的などの軽い説明を&lt;summary&gt;タグで囲んで書く(VisualStudioからだとマウスオーバーでタグの内容が見えます)  
+* コードに説明をコメントアウトで書く 
 </div></details>
 
 ***
