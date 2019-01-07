@@ -76,6 +76,7 @@ Visual Studio 2017
         * Save2 セーブ名[Save2]のディレクトリ  
         * ...  
     * Data データディレクトリ  
+        * System.json システムデータの保存ファイル  
         * Building 建物やマップのデータディレクトリ  
             * Map1 Map1の建物やマップのデータディレクトリ  
                 * Surface マップ地表のデータディレクトリ  
@@ -92,6 +93,7 @@ Visual Studio 2017
                 * ...  
             * Map2 Map2の建物やマップのデータディレクトリ  
             * ...  
+        * Sprite スプライトやテクスチャデータ用のディレクトリ  
   
 Default.jsonはその構造(マップの建物やマップ地表)の一番初めにロードするデータです。
 </div></details>
