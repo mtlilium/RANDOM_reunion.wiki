@@ -21,6 +21,13 @@
 
 </div></details>
 
+<details><summary><a id="pro">制作物</a></summary><div>  
+現在作ったもの。見本用？  
+
+[ProjectDesign/export](https://github.com/sugichan0116/ProjectDesign/tree/master/dot/export)
+
+</div></details>
+
 ***
 
 ## ドット絵講習
