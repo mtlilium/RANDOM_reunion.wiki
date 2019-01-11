@@ -1,12 +1,12 @@
 # デザイン
-デザインチームに関する総合情報ページ
+デザインチームに関するページ
 
 ******
 ## タスク
-### プロジェクト
-
+<details><summary><a id="pro">プロジェクト</a></summary><div>  
 このチームに振られたタスクです。
-https://github.com/mtlilium/RANDOM_reunion/projects/1
+- [デザイン](https://github.com/mtlilium/RANDOM_reunion/projects/1)
+</div></details>
 
 ### 仕様書
 
