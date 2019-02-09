@@ -79,6 +79,7 @@ Visual Studio 2017
         * System.json システムデータの保存ファイル  
         * Building 建物やマップのデータディレクトリ  
             * Map1 Map1の建物やマップのデータディレクトリ  
+                * Mapdata.json マップデータのファイル.  
                 * Surface マップ地表のデータディレクトリ  
                     * Default.json デフォルトのマップ地表データ  
                     * Summer.json 夏用のマップ地表データ(例)  
